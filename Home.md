@@ -1,3 +1,4 @@
 Hi Everyone,
 
-You can find articles and explanations of AlDente on our blog: https://apphousekitchen.com/blog/
+You can find articles and explanations of AlDente on our[blog](https://apphousekitchen.com/blog/).
+
